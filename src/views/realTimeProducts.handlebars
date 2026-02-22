@@ -1,0 +1,31 @@
+<div class="container">
+    <h1>Bienvenido a la tienda</h1>
+    <form id="formNewProduct">
+        <input type="text" name="title" placeholder="Título del producto" required>
+        <input type="text" name="description" placeholder="Descripción del producto" required>
+        <input type="number" name="price" placeholder="Precio del producto" required>
+        <input type="number" name="stock" placeholder="Stock del producto" required>
+        <input type="text" name="code" placeholder="Código del producto" required>
+        <input type="text" name="category" placeholder="Categoría del producto"required>
+        
+        <button type="submit">Agregar Producto</button>
+    </form>
+
+    <h2>Lista de Productos </h2>
+    <ul id="productsList">
+        {{#each products}}
+            <li data-id="{{this.id}}">
+                <div class="meta">
+                    <div>
+                        <div class="title">{{this.title}}</div>
+                        <div class="price">${{this.price}}</div>
+                    </div>
+                </div>
+                <button class="delete-btn" data-id="{{this.id}}">Eliminar</button>
+            </li>
+        {{/each}}
+    </ul>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/index.js"></script>

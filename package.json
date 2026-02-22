@@ -1,0 +1,19 @@
+{
+  "name": "entregable2-quagliotti",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "express": "5.2.1",
+    "express-handlebars": "8.0.3",
+    "socket.io": "4.8.3"
+  }
+}

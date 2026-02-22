@@ -1,0 +1,19 @@
+<div class="container">
+    <h1>Home</h1>
+    <h2>Lista de Productos</h2>
+
+    <ul id="productsList">
+        {{#each products}}
+            <li data-id="{{this.id}}">
+                <div class="meta">
+                    <div>
+                        <div class="title">{{this.title}}</div>
+                        <div class="price">${{this.price}}</div>
+                    </div>
+                </div>
+                <div class="description">{{this.description}}</div>
+                <div class="stock">Stock disponible: {{this.stock}}</div>
+            </li>
+        {{/each}}
+    </ul>
+</div>
